@@ -7,9 +7,9 @@ namespace=cimg
 base_version=2026.11-22.04
 new_version=2026.11
 new_tags=(1.20)
-parentTags=(27.3.4 28.5.0 29.2.0)
+parentTags=(27.3.4 28.5.0 29.2.1)
 # The exact Erlang/OTP release built for each parentTag above, in the same order. Patch releases
 # (e.g. 28.5.0.8) reuse their parentTag's directory and image tags
-erlangVersions=(27.3.4.21 28.5.0.10 29.2.0)
-defaultParentTag=29.2.0
+erlangVersions=(27.3.4.21 28.5.0.11 29.2.1)
+defaultParentTag=29.2.1
 parentSlug=erlang

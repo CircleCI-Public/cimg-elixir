@@ -8,9 +8,9 @@ docker build --file 1.20/27.3.4/browsers/Dockerfile -t cimg/elixir:1.20.5-erlang
 docker build --file 1.20/28.5.0/Dockerfile -t cimg/elixir:1.20.5-erlang-28.5.0 -t cimg/elixir:1.20-erlang-28.5.0 --platform linux/amd64 --push .
 docker build --file 1.20/28.5.0/node/Dockerfile -t cimg/elixir:1.20.5-erlang-28.5.0-node -t cimg/elixir:1.20-erlang-28.5.0-node --platform linux/amd64 --push .
 docker build --file 1.20/28.5.0/browsers/Dockerfile -t cimg/elixir:1.20.5-erlang-28.5.0-browsers -t cimg/elixir:1.20-erlang-28.5.0-browsers --platform linux/amd64 --push .
-docker build --file 1.20/29.2.0/Dockerfile -t cimg/elixir:1.20.5-erlang-29.2.0 -t cimg/elixir:1.20-erlang-29.2.0 --platform linux/amd64 --push .
-docker build --file 1.20/29.2.0/node/Dockerfile -t cimg/elixir:1.20.5-erlang-29.2.0-node -t cimg/elixir:1.20-erlang-29.2.0-node --platform linux/amd64 --push .
-docker build --file 1.20/29.2.0/browsers/Dockerfile -t cimg/elixir:1.20.5-erlang-29.2.0-browsers -t cimg/elixir:1.20-erlang-29.2.0-browsers --platform linux/amd64 --push .
+docker build --file 1.20/29.2.1/Dockerfile -t cimg/elixir:1.20.5-erlang-29.2.1 -t cimg/elixir:1.20-erlang-29.2.1 --platform linux/amd64 --push .
+docker build --file 1.20/29.2.1/node/Dockerfile -t cimg/elixir:1.20.5-erlang-29.2.1-node -t cimg/elixir:1.20-erlang-29.2.1-node --platform linux/amd64 --push .
+docker build --file 1.20/29.2.1/browsers/Dockerfile -t cimg/elixir:1.20.5-erlang-29.2.1-browsers -t cimg/elixir:1.20-erlang-29.2.1-browsers --platform linux/amd64 --push .
 docker build --file 1.19/27.3.4/Dockerfile -t cimg/elixir:1.19.7-erlang-27.3.4 -t cimg/elixir:1.19-erlang-27.3.4 --platform linux/amd64 --push .
 docker build --file 1.19/27.3.4/node/Dockerfile -t cimg/elixir:1.19.7-erlang-27.3.4-node -t cimg/elixir:1.19-erlang-27.3.4-node --platform linux/amd64 --push .
 docker build --file 1.19/27.3.4/browsers/Dockerfile -t cimg/elixir:1.19.7-erlang-27.3.4-browsers -t cimg/elixir:1.19-erlang-27.3.4-browsers --platform linux/amd64 --push .
